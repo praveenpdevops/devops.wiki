@@ -1,0 +1,1 @@
+Lessons learned (LL) is a term in project management that aims to analyze a process/task that was previously done in an organization and yielded a positive or negative outcome. Learning from one’s past mistakes is a great way to improve the next project/task/ assignment outcome. 
